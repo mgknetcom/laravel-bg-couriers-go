@@ -1,0 +1,115 @@
+[
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Shipments/LabelService.createLabel.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "label": {
+                "shipmentNumber": "1051604706552",
+                "storageOfficeName": null,
+                "storagePersonName": null,
+                "createdTime": 1798490055000,
+                "sendTime": null,
+                "deliveryTime": null,
+                "shipmentType": "pack",
+                "packCount": 2,
+                "shipmentDescription": "Books",
+                "weight": 3,
+                "senderDeliveryType": null,
+                "senderClient": null,
+                "senderAgent": null,
+                "senderOfficeCode": null,
+                "senderAddress": null,
+                "receiverDeliveryType": null,
+                "receiverClient": null,
+                "receiverAgent": null,
+                "receiverOfficeCode": null,
+                "receiverAddress": null,
+                "hubCode": "7000",
+                "hubName": "Русе НЛЦ Населено място",
+                "hubNameEN": "Ruse NLC Naseleno myasto",
+                "cdCollectedAmount": 0,
+                "cdCollectedCurrency": "",
+                "cdCollectedTime": null,
+                "cdPaidAmount": 0,
+                "cdPaidCurrency": "",
+                "cdPaidTime": null,
+                "totalPrice": 7.14,
+                "currency": "EUR",
+                "discountPercent": 0,
+                "discountAmount": 0,
+                "discountDescription": "",
+                "senderDueAmount": 0,
+                "receiverDueAmount": 7.14,
+                "otherDueAmount": 0,
+                "deliveryAttemptCount": 0,
+                "previousShipmentNumber": "",
+                "services": [
+                    {
+                        "type": "C",
+                        "description": "Куриерска услуга - градски куриер до 5 кг",
+                        "count": 1,
+                        "paymentSide": "RECEIVER",
+                        "price": 7.14,
+                        "currency": "EUR"
+                    }
+                ],
+                "lastProcessedInstruction": null,
+                "nextShipments": [],
+                "trackingEvents": [],
+                "pdfURL": "http://demo.econt.com/ee/api_export.php?exportMethod=printLoading&loading_num=1051604706552&_key=ab37760e78a9901755abdc4ebeaacbdc300379dd",
+                "expectedDeliveryDate": 1798581600000,
+                "returnShipmentURL": "https://delivery-demo.econt.com/return_shipment.php?_key=5b63c02a98697498e4da81238283ef2e32d659fa&return_shipment_num=1051604706552",
+                "rejectOriginalParcelPaySide": null,
+                "rejectReturnParcelPaySide": null,
+                "shipmentEdition": {
+                    "shipmentNum": 0,
+                    "editionNum": 0,
+                    "editionType": "",
+                    "editionError": "",
+                    "price": "",
+                    "currency": ""
+                },
+                "previousShipment": null,
+                "warnings": "",
+                "shortDeliveryStatus": null,
+                "shortDeliveryStatusEn": null,
+                "routingCode": ""
+            },
+            "blockingPaymentURL": null,
+            "courierRequestID": null,
+            "payAfterAcceptIgnored": null,
+            "delayedDeliveryWarning": "",
+            "delayedRequestWarning": ""
+        }
+    },
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Shipments/ShipmentService.requestCourier.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "courierRequestID": "2026120000000879",
+            "warnings": "",
+            "delayedRequestWarning": "Има временно удължен срок за посещение от куриер на този адрес. Ще се свържем с вас, за да потвърдим възможен срок за посещение. <br>Можете да изпратите пратката от предпочитан офис още днес."
+        }
+    },
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Shipments/LabelService.deleteLabels.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "results": [
+                {
+                    "shipmentNum": "1051604706552",
+                    "error": null
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,14 @@
+{
+  "calculations": [
+    {
+      "serviceId": 505,
+      "error": {
+        "context": "service.additionalServices.cod",
+        "message": "Наложеният платеж надвишава позволената сума",
+        "id": "EE-0001",
+        "code": 410,
+        "component": "$.service.additionalServices.cod.amount"
+      }
+    }
+  ]
+}

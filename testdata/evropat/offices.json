@@ -1,0 +1,28 @@
+{
+  "error": null,
+  "errorMessage": null,
+  "response": [
+    {
+      "officeID": "605",
+      "officeName": "ПЛОВДИВ КИЧУК ПАРИЖ",
+      "officeAddress": "Ул. Охрид  2-6",
+      "officePhone": "+359880000000",
+      "officeWorkTimeFrom": "09:00",
+      "officeWorkTimeTo": "18:00",
+      "officeDestinationID": "3792",
+      "lat": "42.111940",
+      "lng": "24.760060"
+    },
+    {
+      "officeID": "107",
+      "officeName": "СОФИЯ ЦЕНТЪР",
+      "officeAddress": "ул. Пример 1",
+      "officePhone": "+359880000001",
+      "officeWorkTimeFrom": "09:00",
+      "officeWorkTimeTo": "19:00",
+      "officeDestinationID": "273",
+      "lat": "42.69",
+      "lng": "23.32"
+    }
+  ]
+}

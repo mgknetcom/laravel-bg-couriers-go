@@ -1,0 +1,6 @@
+{
+  "streets": [
+    {"id": 3065, "siteId": 68134, "type": "ул.", "typeEn": "ul.", "name": "ЧЕРКОВНА", "nameEn": "CHERKOVNA"},
+    {"id": 3066, "siteId": 68134, "type": "бул.", "typeEn": "bul.", "name": "ЧЕРНИ ВРЪХ", "nameEn": "CHERNI VRAH"}
+  ]
+}

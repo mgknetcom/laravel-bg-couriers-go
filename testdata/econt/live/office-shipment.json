@@ -1,0 +1,433 @@
+[
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Shipments/LabelService.createLabel.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "label": {
+                "shipmentNumber": "1051604706545",
+                "storageOfficeName": null,
+                "storagePersonName": null,
+                "createdTime": 1798490052000,
+                "sendTime": null,
+                "deliveryTime": null,
+                "shipmentType": "pack",
+                "packCount": 1,
+                "shipmentDescription": "Books",
+                "weight": 1.5,
+                "senderDeliveryType": null,
+                "senderClient": null,
+                "senderAgent": null,
+                "senderOfficeCode": null,
+                "senderAddress": null,
+                "receiverDeliveryType": null,
+                "receiverClient": null,
+                "receiverAgent": null,
+                "receiverOfficeCode": null,
+                "receiverAddress": null,
+                "hubCode": "1000",
+                "hubName": "София НЛЦ Населено място",
+                "hubNameEN": "Sofiya NLC Naseleno miasto",
+                "cdCollectedAmount": 0,
+                "cdCollectedCurrency": "",
+                "cdCollectedTime": null,
+                "cdPaidAmount": 0,
+                "cdPaidCurrency": "",
+                "cdPaidTime": null,
+                "totalPrice": 4.21,
+                "currency": "EUR",
+                "discountPercent": 0,
+                "discountAmount": 0,
+                "discountDescription": "",
+                "senderDueAmount": 4.21,
+                "receiverDueAmount": 0,
+                "otherDueAmount": 0,
+                "deliveryAttemptCount": 0,
+                "previousShipmentNumber": "",
+                "services": [
+                    {
+                        "type": "C",
+                        "description": "Куриерска услуга - между офисите на куриера до 2 кг",
+                        "count": 1,
+                        "paymentSide": "SENDER",
+                        "price": 3.78,
+                        "currency": "EUR"
+                    },
+                    {
+                        "type": "OC",
+                        "description": "Обявена стойност",
+                        "count": 25.5,
+                        "paymentSide": "SENDER",
+                        "price": 0.04,
+                        "currency": "EUR"
+                    },
+                    {
+                        "type": "CD",
+                        "description": "Такса наложен платеж",
+                        "count": 25.5,
+                        "paymentSide": "SENDER",
+                        "price": 0.39,
+                        "currency": "EUR"
+                    }
+                ],
+                "lastProcessedInstruction": null,
+                "nextShipments": [],
+                "trackingEvents": [],
+                "pdfURL": "http://demo.econt.com/ee/api_export.php?exportMethod=printLoading&loading_num=1051604706545&_key=678b9276c07cb7eedf5ad6e727f061cb323e8342",
+                "expectedDeliveryDate": 1798581600000,
+                "returnShipmentURL": "https://delivery-demo.econt.com/return_shipment.php?_key=bb82d3bbaf28d6bf7fdf61c4bfca6edf3a5b320f&return_shipment_num=1051604706545",
+                "rejectOriginalParcelPaySide": null,
+                "rejectReturnParcelPaySide": null,
+                "shipmentEdition": {
+                    "shipmentNum": 0,
+                    "editionNum": 0,
+                    "editionType": "",
+                    "editionError": "",
+                    "price": "",
+                    "currency": ""
+                },
+                "previousShipment": null,
+                "warnings": "",
+                "shortDeliveryStatus": null,
+                "shortDeliveryStatusEn": null,
+                "routingCode": ""
+            },
+            "blockingPaymentURL": null,
+            "courierRequestID": null,
+            "payAfterAcceptIgnored": null,
+            "delayedDeliveryWarning": "",
+            "delayedRequestWarning": ""
+        }
+    },
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Shipments/ShipmentService.getShipmentStatuses.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "shipmentStatuses": [
+                {
+                    "status": {
+                        "shipmentNumber": "1051604706545",
+                        "storageOfficeName": null,
+                        "storagePersonName": null,
+                        "createdTime": null,
+                        "sendTime": null,
+                        "deliveryTime": null,
+                        "shipmentType": "pack",
+                        "packCount": 1,
+                        "shipmentDescription": "Books",
+                        "weight": 1.5,
+                        "senderDeliveryType": "office",
+                        "senderClient": {
+                            "id": null,
+                            "name": "[redacted]",
+                            "nameEn": null,
+                            "phones": [],
+                            "email": null,
+                            "skypeAccounts": [],
+                            "clientNumber": null,
+                            "clientNumberEn": null,
+                            "juridicalEntity": null,
+                            "personalIDType": null,
+                            "personalIDNumber": null,
+                            "companyType": null,
+                            "ein": null,
+                            "ddsEinPrefix": null,
+                            "ddsEin": null,
+                            "registrationAddress": null,
+                            "molName": null,
+                            "molEGN": null,
+                            "molIDNum": null
+                        },
+                        "senderAgent": null,
+                        "senderOfficeCode": "9035",
+                        "senderAddress": null,
+                        "receiverDeliveryType": "office",
+                        "receiverClient": {
+                            "id": null,
+                            "name": "[redacted]",
+                            "nameEn": null,
+                            "phones": [],
+                            "email": null,
+                            "skypeAccounts": [],
+                            "clientNumber": null,
+                            "clientNumberEn": null,
+                            "juridicalEntity": null,
+                            "personalIDType": null,
+                            "personalIDNumber": null,
+                            "companyType": null,
+                            "ein": null,
+                            "ddsEinPrefix": null,
+                            "ddsEin": null,
+                            "registrationAddress": null,
+                            "molName": null,
+                            "molEGN": null,
+                            "molIDNum": null
+                        },
+                        "receiverAgent": null,
+                        "receiverOfficeCode": "1127",
+                        "receiverAddress": null,
+                        "hubCode": null,
+                        "hubName": null,
+                        "hubNameEN": null,
+                        "cdCollectedAmount": 0,
+                        "cdCollectedCurrency": "€",
+                        "cdCollectedTime": null,
+                        "cdPaidAmount": 0,
+                        "cdPaidCurrency": "€",
+                        "cdPaidTime": null,
+                        "totalPrice": 4.21,
+                        "currency": "€",
+                        "discountPercent": null,
+                        "discountAmount": null,
+                        "discountDescription": null,
+                        "senderDueAmount": 4.21,
+                        "receiverDueAmount": null,
+                        "otherDueAmount": 4.21,
+                        "deliveryAttemptCount": null,
+                        "previousShipmentNumber": null,
+                        "services": [
+                            {
+                                "type": "C",
+                                "description": "Куриерска услуга - между офисите на куриера до 2 кг",
+                                "count": 1,
+                                "paymentSide": "sender",
+                                "price": 3.78,
+                                "currency": "€"
+                            },
+                            {
+                                "type": "CD",
+                                "description": "Такса наложен платеж",
+                                "count": 25.5,
+                                "paymentSide": "sender",
+                                "price": 0.39,
+                                "currency": "€"
+                            },
+                            {
+                                "type": "OC",
+                                "description": "Обявена стойност",
+                                "count": 25.5,
+                                "paymentSide": "sender",
+                                "price": 0.04,
+                                "currency": "€"
+                            }
+                        ],
+                        "lastProcessedInstruction": null,
+                        "nextShipments": [],
+                        "trackingEvents": [
+                            {
+                                "isReceipt": false,
+                                "destinationType": "prepared",
+                                "destinationDetails": "Очаква предаване към Еконт",
+                                "destinationDetailsEn": "Awaiting delivery to Econt",
+                                "officeName": null,
+                                "officeNameEn": null,
+                                "cityName": null,
+                                "cityNameEn": null,
+                                "countryCode": null,
+                                "officeCode": null,
+                                "time": 1798490052000
+                            }
+                        ],
+                        "pdfURL": "http://demo.econt.com/ee/api_export.php?exportMethod=printLoading&loading_num=1051604706545&_key=678b9276c07cb7eedf5ad6e727f061cb323e8342",
+                        "expectedDeliveryDate": null,
+                        "returnShipmentURL": null,
+                        "rejectOriginalParcelPaySide": null,
+                        "rejectReturnParcelPaySide": null,
+                        "shipmentEdition": null,
+                        "previousShipment": {
+                            "shipmentNumber": null,
+                            "reason": null,
+                            "pdfURL": null
+                        },
+                        "warnings": null,
+                        "shortDeliveryStatus": "Очаква предаване към Еконт",
+                        "shortDeliveryStatusEn": "Awaiting delivery to Econt",
+                        "routingCode": null
+                    },
+                    "error": null
+                }
+            ]
+        }
+    },
+    {
+        "method": "GET",
+        "url": "http://demo.econt.com/ee/api_export.php",
+        "status": 200,
+        "contentType": "application/pdf",
+        "type": "pdf",
+        "body": null
+    },
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Shipments/ShipmentService.getShipmentStatuses.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "shipmentStatuses": [
+                {
+                    "status": {
+                        "shipmentNumber": "1051604706545",
+                        "storageOfficeName": null,
+                        "storagePersonName": null,
+                        "createdTime": null,
+                        "sendTime": null,
+                        "deliveryTime": null,
+                        "shipmentType": "pack",
+                        "packCount": 1,
+                        "shipmentDescription": "Books",
+                        "weight": 1.5,
+                        "senderDeliveryType": "office",
+                        "senderClient": {
+                            "id": null,
+                            "name": "[redacted]",
+                            "nameEn": null,
+                            "phones": [],
+                            "email": null,
+                            "skypeAccounts": [],
+                            "clientNumber": null,
+                            "clientNumberEn": null,
+                            "juridicalEntity": null,
+                            "personalIDType": null,
+                            "personalIDNumber": null,
+                            "companyType": null,
+                            "ein": null,
+                            "ddsEinPrefix": null,
+                            "ddsEin": null,
+                            "registrationAddress": null,
+                            "molName": null,
+                            "molEGN": null,
+                            "molIDNum": null
+                        },
+                        "senderAgent": null,
+                        "senderOfficeCode": "9035",
+                        "senderAddress": null,
+                        "receiverDeliveryType": "office",
+                        "receiverClient": {
+                            "id": null,
+                            "name": "[redacted]",
+                            "nameEn": null,
+                            "phones": [],
+                            "email": null,
+                            "skypeAccounts": [],
+                            "clientNumber": null,
+                            "clientNumberEn": null,
+                            "juridicalEntity": null,
+                            "personalIDType": null,
+                            "personalIDNumber": null,
+                            "companyType": null,
+                            "ein": null,
+                            "ddsEinPrefix": null,
+                            "ddsEin": null,
+                            "registrationAddress": null,
+                            "molName": null,
+                            "molEGN": null,
+                            "molIDNum": null
+                        },
+                        "receiverAgent": null,
+                        "receiverOfficeCode": "1127",
+                        "receiverAddress": null,
+                        "hubCode": null,
+                        "hubName": null,
+                        "hubNameEN": null,
+                        "cdCollectedAmount": 0,
+                        "cdCollectedCurrency": "€",
+                        "cdCollectedTime": null,
+                        "cdPaidAmount": 0,
+                        "cdPaidCurrency": "€",
+                        "cdPaidTime": null,
+                        "totalPrice": 4.21,
+                        "currency": "€",
+                        "discountPercent": null,
+                        "discountAmount": null,
+                        "discountDescription": null,
+                        "senderDueAmount": 4.21,
+                        "receiverDueAmount": null,
+                        "otherDueAmount": 4.21,
+                        "deliveryAttemptCount": null,
+                        "previousShipmentNumber": null,
+                        "services": [
+                            {
+                                "type": "C",
+                                "description": "Куриерска услуга - между офисите на куриера до 2 кг",
+                                "count": 1,
+                                "paymentSide": "sender",
+                                "price": 3.78,
+                                "currency": "€"
+                            },
+                            {
+                                "type": "CD",
+                                "description": "Такса наложен платеж",
+                                "count": 25.5,
+                                "paymentSide": "sender",
+                                "price": 0.39,
+                                "currency": "€"
+                            },
+                            {
+                                "type": "OC",
+                                "description": "Обявена стойност",
+                                "count": 25.5,
+                                "paymentSide": "sender",
+                                "price": 0.04,
+                                "currency": "€"
+                            }
+                        ],
+                        "lastProcessedInstruction": null,
+                        "nextShipments": [],
+                        "trackingEvents": [
+                            {
+                                "isReceipt": false,
+                                "destinationType": "prepared",
+                                "destinationDetails": "Очаква предаване към Еконт",
+                                "destinationDetailsEn": "Awaiting delivery to Econt",
+                                "officeName": null,
+                                "officeNameEn": null,
+                                "cityName": null,
+                                "cityNameEn": null,
+                                "countryCode": null,
+                                "officeCode": null,
+                                "time": 1798490052000
+                            }
+                        ],
+                        "pdfURL": "http://demo.econt.com/ee/api_export.php?exportMethod=printLoading&loading_num=1051604706545&_key=678b9276c07cb7eedf5ad6e727f061cb323e8342",
+                        "expectedDeliveryDate": null,
+                        "returnShipmentURL": null,
+                        "rejectOriginalParcelPaySide": null,
+                        "rejectReturnParcelPaySide": null,
+                        "shipmentEdition": null,
+                        "previousShipment": {
+                            "shipmentNumber": null,
+                            "reason": null,
+                            "pdfURL": null
+                        },
+                        "warnings": null,
+                        "shortDeliveryStatus": "Очаква предаване към Еконт",
+                        "shortDeliveryStatusEn": "Awaiting delivery to Econt",
+                        "routingCode": null
+                    },
+                    "error": null
+                }
+            ]
+        }
+    },
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Shipments/LabelService.deleteLabels.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "results": [
+                {
+                    "shipmentNum": "1051604706545",
+                    "error": null
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,13 @@
+{
+  "parcels": [
+    {
+      "parcelId": "61234567890",
+      "operations": [
+        {"dateTime": "2026-12-29T10:15:00+02:00", "operationCode": 148, "description": "Получени данни за пратката"},
+        {"dateTime": "2026-12-29T17:40:00+02:00", "operationCode": 2, "description": "Напуснала склад", "place": "РУСЕ"},
+        {"dateTime": "2026-12-30T09:05:00+02:00", "operationCode": 134, "description": "Пратката е в офис", "place": "СОФИЯ"},
+        {"dateTime": "2026-12-30T15:20:00+02:00", "operationCode": -14, "description": "Доставена", "place": "СОФИЯ", "consignee": "T. R."}
+      ]
+    }
+  ]
+}

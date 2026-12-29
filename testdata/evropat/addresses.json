@@ -1,0 +1,22 @@
+{
+  "error": null,
+  "errorMessage": null,
+  "response": [
+    {
+      "destinationID": "273",
+      "addressID": "133144",
+      "address": "акад. димитър ангелов",
+      "addressFull": "кв. акад. димитър ангелов",
+      "typeName": "кв",
+      "typeNameFull": "квартал"
+    },
+    {
+      "destinationID": "273",
+      "addressID": "133200",
+      "address": "витоша",
+      "addressFull": "бул. витоша",
+      "typeName": "бул",
+      "typeNameFull": "булевард"
+    }
+  ]
+}

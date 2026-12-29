@@ -1,0 +1,8 @@
+{
+  "error": "INVALID_RECIPIENT_PHONE",
+  "errorMessage": "Невалиден телефон на получателя.",
+  "request": {
+    "clientKey": "[secret]"
+  },
+  "response": null
+}

@@ -1,0 +1,9 @@
+{
+  "error": {
+    "context": "recipient.address.siteId",
+    "message": "Невалидно населено място",
+    "id": "EE-0002",
+    "code": 120,
+    "component": "$.recipient.address.siteId"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "error": null,
+  "errorMessage": null,
+  "response": {
+    "totalCourierServicesPrice": "5.50000",
+    "mainServicePrice": "5.00000",
+    "additionalServicesPrice": "0.00000",
+    "cashOnDeliveryPrice": "0.40000",
+    "insurancePrice": "0.10000",
+    "fuelTaxValue": "17.27273",
+    "fuelTaxPrice": "0.95000",
+    "priceListToBeUsed": "MAIN",
+    "price": "6.4500",
+    "mainCurrency": "EUR",
+    "secondCurrency": null,
+    "priceSecondCurrency": null
+  }
+}

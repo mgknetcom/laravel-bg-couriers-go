@@ -1,0 +1,85 @@
+{
+  "calculations": [
+    {
+      "serviceId": 505,
+      "additionalServices": {
+        "cod": {
+          "amount": 25.5,
+          "currencyCode": "EUR"
+        }
+      },
+      "price": {
+        "amount": 4.6,
+        "vat": 0.92,
+        "total": 5.52,
+        "currency": "EUR",
+        "amountLocal": 4.6,
+        "vatLocal": 0.92,
+        "totalLocal": 5.52,
+        "currencyLocal": "EUR",
+        "details": {
+          "net": {
+            "amount": 4.0,
+            "vatPercent": 0.2
+          },
+          "codPremium": {
+            "amount": 0.5,
+            "vatPercent": 0.2
+          },
+          "insurancePremium": {
+            "amount": 0.1,
+            "vatPercent": 0.2
+          },
+          "codBase": {
+            "amount": 25.5,
+            "vatPercent": 0.0
+          },
+          "insuranceBase": {
+            "amount": 25.5,
+            "vatPercent": 0.0
+          },
+          "vat": {
+            "amount": 0.92,
+            "vatPercent": 0.0
+          },
+          "total": {
+            "amount": 5.52,
+            "vatPercent": 0.0
+          }
+        },
+        "detailsLocal": {
+          "net": {
+            "amount": 4.0,
+            "vatPercent": 0.2
+          },
+          "codPremium": {
+            "amount": 0.5,
+            "vatPercent": 0.2
+          },
+          "insurancePremium": {
+            "amount": 0.1,
+            "vatPercent": 0.2
+          },
+          "codBase": {
+            "amount": 25.5,
+            "vatPercent": 0.0
+          },
+          "insuranceBase": {
+            "amount": 25.5,
+            "vatPercent": 0.0
+          },
+          "vat": {
+            "amount": 0.92,
+            "vatPercent": 0.0
+          },
+          "total": {
+            "amount": 5.52,
+            "vatPercent": 0.0
+          }
+        }
+      },
+      "pickupDate": "2026-12-29",
+      "deliveryDeadline": "2026-12-30T19:00:00+02:00"
+    }
+  ]
+}

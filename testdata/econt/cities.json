@@ -1,0 +1,244 @@
+{
+  "cities": [
+    {
+      "id": 7,
+      "country": {
+        "id": null,
+        "code2": "BG",
+        "code3": "BGR",
+        "name": "България",
+        "nameEn": "Bulgaria",
+        "isEU": true
+      },
+      "postCode": "9000",
+      "name": "Варна",
+      "nameEn": "Varna",
+      "regionName": "Варна",
+      "regionNameEn": "Varna",
+      "phoneCode": "52",
+      "location": null,
+      "expressCityDeliveries": true,
+      "monday": true,
+      "tuesday": true,
+      "wednesday": true,
+      "thursday": true,
+      "friday": true,
+      "saturday": true,
+      "sunday": false,
+      "serviceDays": 0,
+      "zoneId": 1,
+      "zoneName": "Зона А",
+      "zoneNameEn": "Зона А",
+      "servingOffices": [
+        {
+          "officeCode": "9000",
+          "servingType": "from_office_courier"
+        },
+        {
+          "officeCode": "9000",
+          "servingType": "to_office_courier"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "country": {
+        "id": null,
+        "code2": "BG",
+        "code3": "BGR",
+        "name": "България",
+        "nameEn": "Bulgaria",
+        "isEU": true
+      },
+      "postCode": "7000",
+      "name": "Русе",
+      "nameEn": "Ruse",
+      "regionName": "Русе",
+      "regionNameEn": "Ruse",
+      "phoneCode": "82",
+      "location": null,
+      "expressCityDeliveries": true,
+      "monday": true,
+      "tuesday": true,
+      "wednesday": true,
+      "thursday": true,
+      "friday": true,
+      "saturday": true,
+      "sunday": false,
+      "serviceDays": 0,
+      "zoneId": 1,
+      "zoneName": "Зона А",
+      "zoneNameEn": "Зона А",
+      "servingOffices": [
+        {
+          "officeCode": "7000",
+          "servingType": "from_door_courier"
+        },
+        {
+          "officeCode": "7000",
+          "servingType": "to_door_courier"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "country": {
+        "id": null,
+        "code2": "BG",
+        "code3": "BGR",
+        "name": "България",
+        "nameEn": "Bulgaria",
+        "isEU": true
+      },
+      "postCode": "4330",
+      "name": "Сопот",
+      "nameEn": "Sopot",
+      "regionName": "Пловдив",
+      "regionNameEn": "Plovdiv",
+      "phoneCode": "3134",
+      "location": null,
+      "expressCityDeliveries": true,
+      "monday": true,
+      "tuesday": true,
+      "wednesday": true,
+      "thursday": true,
+      "friday": true,
+      "saturday": true,
+      "sunday": false,
+      "serviceDays": 0,
+      "zoneId": 1,
+      "zoneName": "Зона А",
+      "zoneNameEn": "Зона А",
+      "servingOffices": [
+        {
+          "officeCode": "4330",
+          "servingType": "from_office_courier"
+        },
+        {
+          "officeCode": "4330",
+          "servingType": "to_office_courier"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "country": {
+        "id": null,
+        "code2": "BG",
+        "code3": "BGR",
+        "name": "България",
+        "nameEn": "Bulgaria",
+        "isEU": true
+      },
+      "postCode": "1000",
+      "name": "София",
+      "nameEn": "Sofia",
+      "regionName": "София",
+      "regionNameEn": "Sofia",
+      "phoneCode": "2",
+      "location": null,
+      "expressCityDeliveries": true,
+      "monday": true,
+      "tuesday": true,
+      "wednesday": true,
+      "thursday": true,
+      "friday": true,
+      "saturday": true,
+      "sunday": false,
+      "serviceDays": 0,
+      "zoneId": 1,
+      "zoneName": "Зона А",
+      "zoneNameEn": "Зона А",
+      "servingOffices": [
+        {
+          "officeCode": "1000",
+          "servingType": "from_door_courier"
+        },
+        {
+          "officeCode": "1000",
+          "servingType": "to_door_courier"
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "country": {
+        "id": null,
+        "code2": "BG",
+        "code3": "BGR",
+        "name": "България",
+        "nameEn": "Bulgaria",
+        "isEU": true
+      },
+      "postCode": "8130",
+      "name": "Созопол",
+      "nameEn": "Sozopol",
+      "regionName": "Бургас",
+      "regionNameEn": "Burgas",
+      "phoneCode": "550",
+      "location": null,
+      "expressCityDeliveries": true,
+      "monday": true,
+      "tuesday": true,
+      "wednesday": true,
+      "thursday": true,
+      "friday": true,
+      "saturday": true,
+      "sunday": false,
+      "serviceDays": 0,
+      "zoneId": 1,
+      "zoneName": "Зона А",
+      "zoneNameEn": "Зона А",
+      "servingOffices": [
+        {
+          "officeCode": "8130",
+          "servingType": "from_office_courier"
+        },
+        {
+          "officeCode": "8130",
+          "servingType": "to_office_courier"
+        }
+      ]
+    },
+    {
+      "id": 26379,
+      "country": {
+        "id": null,
+        "code2": "BG",
+        "code3": "BGR",
+        "name": "България",
+        "nameEn": "Bulgaria",
+        "isEU": true
+      },
+      "postCode": "5571",
+      "name": "Сопот",
+      "nameEn": "Sopot",
+      "regionName": "Ловеч",
+      "regionNameEn": "Lovech",
+      "phoneCode": "0",
+      "location": null,
+      "expressCityDeliveries": false,
+      "monday": true,
+      "tuesday": false,
+      "wednesday": true,
+      "thursday": false,
+      "friday": false,
+      "saturday": false,
+      "sunday": false,
+      "serviceDays": 0,
+      "zoneId": 3,
+      "zoneName": "Зона В",
+      "zoneNameEn": "Зона В",
+      "servingOffices": [
+        {
+          "officeCode": "5506",
+          "servingType": "from_door_courier"
+        },
+        {
+          "officeCode": "5506",
+          "servingType": "to_door_courier"
+        }
+      ]
+    }
+  ]
+}

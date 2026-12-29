@@ -1,0 +1,24 @@
+{
+  "sites": [
+    {
+      "id": 63427,
+      "countryId": 100,
+      "mainSiteId": null,
+      "type": "гр.",
+      "typeEn": "gr.",
+      "name": "РУСЕ",
+      "nameEn": "RUSE",
+      "municipality": "РУСЕ",
+      "municipalityEn": "RUSE",
+      "region": "РУСЕ",
+      "regionEn": "RUSE",
+      "postCode": "7000",
+      "addressNomenclature": 1,
+      "x": 25.97080,
+      "y": 43.84860,
+      "servingDays": "1111110",
+      "servingOfficeId": 700,
+      "servingHubOfficeId": 700
+    }
+  ]
+}

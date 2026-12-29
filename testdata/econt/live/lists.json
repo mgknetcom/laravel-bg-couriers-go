@@ -1,0 +1,3980 @@
+[
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Nomenclatures/NomenclaturesService.getCities.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "cities": [
+                {
+                    "id": 35,
+                    "country": {
+                        "id": null,
+                        "code2": "BG",
+                        "code3": "BGR",
+                        "name": "България",
+                        "nameEn": "Bulgaria",
+                        "isEU": true
+                    },
+                    "postCode": "7000",
+                    "name": "Русе",
+                    "nameEn": "Ruse",
+                    "regionName": "Русе",
+                    "regionNameEn": "Ruse",
+                    "phoneCode": "82",
+                    "location": null,
+                    "expressCityDeliveries": true,
+                    "monday": true,
+                    "tuesday": true,
+                    "wednesday": true,
+                    "thursday": true,
+                    "friday": true,
+                    "saturday": true,
+                    "sunday": false,
+                    "serviceDays": 0,
+                    "zoneId": 1,
+                    "zoneName": "Зона А",
+                    "zoneNameEn": "Зона А",
+                    "servingOffices": [
+                        {
+                            "officeCode": "7000",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_door_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7000",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "70001",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "70001",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7006",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7006",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7006",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7006",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7006",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7006",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7006",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7006",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7013",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7013",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7013",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7013",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7013",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7019",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7019",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7019",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7019",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7019",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7019",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7020",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7005",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7005",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7005",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7005",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7005",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7005",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7022",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7022",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7022",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7022",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7022",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7022",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_door_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7023",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7026",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "70038",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "70038",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "70038",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "70038",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "70038",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_door_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7028",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70048",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_door_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7029",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7032",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7032",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7032",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7032",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7033",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7033",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7033",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7033",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7033",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7033",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70002",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70068",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7039",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7039",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7039",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7039",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7039",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7039",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7041",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7041",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7041",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7041",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7041",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7041",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7041",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7041",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7042",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7042",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7042",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7042",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7042",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7042",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7042",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7042",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7043",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7043",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7043",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7043",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7043",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7043",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7044",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7044",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7044",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7044",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7044",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7044",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7046",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7046",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7046",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "7046",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "7046",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7046",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7046",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7046",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "to_door_trans_pallet"
+                        },
+                        {
+                            "officeCode": "70006",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "70007",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "70007",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "70007",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "70007",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "70007",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "70007",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "70007",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70007",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70078",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "700021",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_door_trans_pallet"
+                        },
+                        {
+                            "officeCode": "70011",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "7047",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "7047",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "7047",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "7047",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "7047",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "7047",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "7047",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "80556",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "80556",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "80556",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "70088",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "123123123",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "123123123",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "123123123",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "123123123",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "123123123",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "123123123",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "123123123",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "700001",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "700001",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "700001",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "700001",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "700001",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "700001",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "700001",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "700001",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_door_trans_pallet"
+                        },
+                        {
+                            "officeCode": "1702",
+                            "servingType": "to_office_trans_pallet"
+                        },
+                        {
+                            "officeCode": "950002",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "950002",
+                            "servingType": "to_office_courier"
+                        }
+                    ]
+                },
+                {
+                    "id": 23868,
+                    "country": {
+                        "id": null,
+                        "code2": "BG",
+                        "code3": "BGR",
+                        "name": "България",
+                        "nameEn": "Bulgaria",
+                        "isEU": true
+                    },
+                    "postCode": "3730",
+                    "name": "Дружба",
+                    "nameEn": "Druzhba",
+                    "regionName": "Видин",
+                    "regionNameEn": "Vidin",
+                    "phoneCode": "0",
+                    "location": null,
+                    "expressCityDeliveries": false,
+                    "monday": false,
+                    "tuesday": true,
+                    "wednesday": false,
+                    "thursday": true,
+                    "friday": false,
+                    "saturday": false,
+                    "sunday": false,
+                    "serviceDays": 0,
+                    "zoneId": 3,
+                    "zoneName": "Зона В",
+                    "zoneNameEn": "Зона В",
+                    "servingOffices": [
+                        {
+                            "officeCode": "37008",
+                            "servingType": "from_door_courier"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_door_courier"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "from_office_courier"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_office_courier"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "from_door_cargo"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_door_cargo"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "from_office_cargo"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_office_cargo"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "from_door_post"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_door_post"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "from_office_post"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_office_post"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "code1"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "from_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_door_cargo_expres"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "from_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_office_cargo_expres"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_door_trans_pallet"
+                        },
+                        {
+                            "officeCode": "37008",
+                            "servingType": "to_office_trans_pallet"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Nomenclatures/NomenclaturesService.getOffices.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "offices": [
+                {
+                    "id": 106441,
+                    "code": "1702",
+                    "isMPS": false,
+                    "isAPS": true,
+                    "name": "Еконтомат Русе",
+                    "nameEn": "Econtomat Ruse",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе бул. Тутракан №8",
+                        "fullAddressEn": " Ruse Tutrakan Blvd. №8",
+                        "quarter": null,
+                        "street": "бул. Тутракан",
+                        "num": "8",
+                        "other": "",
+                        "location": {
+                            "latitude": null,
+                            "longitude": null,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798491600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "1702",
+                    "hubName": "Еконтомат Русе",
+                    "hubNameEn": "Econtomat Ruse",
+                    "isDrive": false
+                },
+                {
+                    "id": 107987,
+                    "code": "950002",
+                    "isMPS": false,
+                    "isAPS": true,
+                    "name": "Еконтомат Русе Виртуален 950002",
+                    "nameEn": "Econtomat Ruse Virtualen 950002",
+                    "phones": [],
+                    "emails": [],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе бул. Тутракан №11",
+                        "fullAddressEn": " Ruse Tutrakan Blvd. №11",
+                        "quarter": null,
+                        "street": "бул. Тутракан",
+                        "num": "11",
+                        "other": "",
+                        "location": {
+                            "latitude": null,
+                            "longitude": null,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798408860000,
+                    "normalBusinessHoursTo": 1798495140000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "courier"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "950002",
+                    "hubName": "Еконтомат Русе Виртуален 950002",
+                    "hubNameEn": "Econtomat Ruse Virtualen 950002",
+                    "isDrive": false
+                },
+                {
+                    "id": 100001241,
+                    "code": "7203@7290",
+                    "isMPS": true,
+                    "isAPS": false,
+                    "name": "Мобилен офис (Лозница Мобилна пощенска станция - гр. Лозница, ул. Дружба 11, срещу автогарата)",
+                    "nameEn": "Mobile office (Loznitsa Мobile post station - gr. Loznitsa, ul. Druzhba 11, opposite the Bus Station)",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 1241,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7290",
+                            "name": "Лозница",
+                            "nameEn": "Loznitsa",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": "Мобилна пощенска станция - гр. Лозница, ул. Дружба 11, срещу автогарата",
+                        "fullAddressEn": "Мobile post station - gr. Loznitsa, ul. Druzhba 11, opposite the Bus Station",
+                        "quarter": null,
+                        "street": null,
+                        "num": null,
+                        "other": "",
+                        "location": {
+                            "latitude": 43.371419,
+                            "longitude": 26.598377,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;БИИСТ ИВ ЕООД\nРаботи от 03.02.2015 г.\nЗаповед № 36 / 29.01.2015 г.;\nЕлис Инвест ЕООД от 01.11.2016г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798443000000,
+                    "normalBusinessHoursTo": 1798448400000,
+                    "halfDayBusinessHoursFrom": 1798443000000,
+                    "halfDayBusinessHoursTo": 1798448400000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7203",
+                    "hubName": "Разград Автогара",
+                    "hubNameEn": "Razgrad Avtogara",
+                    "isDrive": false
+                },
+                {
+                    "id": 556,
+                    "code": "5810",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Плевен Дружба",
+                    "nameEn": "Pleven Drujba",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 32,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "5800",
+                            "name": "Плевен",
+                            "nameEn": "Pleven",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Плевен ж.к. Дружба ул. България №6",
+                        "fullAddressEn": " Pleven zh.k. Drujba ul. Bylgariya №6",
+                        "quarter": "ж.к. Дружба",
+                        "street": "ул. България",
+                        "num": "6",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.4041295155419,
+                            "longitude": 24.63391951920471,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;КАРИНА М.Б.ЕООД\nРаботи от 11.03.2011 г.\nЗаповед № 82 / 10.03.2011 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "5800",
+                    "hubName": "Плевен НЛЦ",
+                    "hubNameEn": "Pleven NLC",
+                    "isDrive": false
+                },
+                {
+                    "id": 1000,
+                    "code": "7029",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе",
+                    "nameEn": "Ruse",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе кв. Пристанище Изток сссс",
+                        "fullAddressEn": " Ruse kv. Pristanishte Iztok",
+                        "quarter": "кв. Пристанище Изток",
+                        "street": null,
+                        "num": "",
+                        "other": "сссс",
+                        "location": {
+                            "latitude": 43.87198904873441,
+                            "longitude": 26.00931583299636,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;АЛЕКСА 2017 ООД\nРаботи от 03.01.2015 г.\nЗаповед № 688 / 29.12.2014 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798462800000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 34129,
+                    "code": "70068",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе - Димитър Горанов",
+                    "nameEn": "Ruse - Dimityr Goranov",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе кв. Русофилите №9 асдадс",
+                        "fullAddressEn": " Ruse kv. Rusofilite №9",
+                        "quarter": "кв. Русофилите",
+                        "street": null,
+                        "num": "9",
+                        "other": "асдадс",
+                        "location": {
+                            "latitude": 43.82088259253731,
+                            "longitude": 25.973008579826338,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП Димини ООД.\nРаботи от 24.07.2017г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 965,
+                    "code": "70048",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе - Крум Атанас",
+                    "nameEn": "Ruse - Atanas Atanasov",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе кв. Източна Промишлена Зона бул. Тутракан №47",
+                        "fullAddressEn": " Ruse kv. Iztochna Promishlena Zona Tutrakan Blvd. №47",
+                        "quarter": "кв. Източна Промишлена Зона",
+                        "street": "бул. Тутракан",
+                        "num": "47",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.87192,
+                            "longitude": 25.9996,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "МФ;Атанасов-Дяков Еконт ООД\nРаботи от 01.12.2014 г.\nЗаповед № 612 / 26.11.2014 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 37511,
+                    "code": "700001",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Econt Drive",
+                    "nameEn": "Ruse Econt Drive",
+                    "phones": [],
+                    "emails": [],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ж.к. Здравец Изток бул. Тутракан №47",
+                        "fullAddressEn": " Ruse zh.k. Zdravets Iztok Tutrakan Blvd. №47",
+                        "quarter": "ж.к. Здравец Изток",
+                        "street": "бул. Тутракан",
+                        "num": "47",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.873987,
+                            "longitude": 26.010088,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798480800000,
+                    "halfDayBusinessHoursFrom": 1798419600000,
+                    "halfDayBusinessHoursTo": 1798462800000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "700001",
+                    "hubName": "Русе Econt Drive",
+                    "hubNameEn": "Ruse Econt Drive",
+                    "isDrive": true
+                },
+                {
+                    "id": 428,
+                    "code": "7013",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе АСДАСД",
+                    "nameEn": "Ruse Nikolaevska",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ж.к. ЦЮР ул. Николаевска №109",
+                        "fullAddressEn": " Ruse zh.k. CUR ul. Nikolaevska №109",
+                        "quarter": "ж.к. ЦЮР",
+                        "street": "ул. Николаевска",
+                        "num": "109",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.8346688,
+                            "longitude": 25.9546448,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;ЕКЗОТИК ЕООД\nРаботи от 14.12.2009 г.\nЗаповед № 1166 / 11.12.2009 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 784,
+                    "code": "7022",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Атанас",
+                    "nameEn": "Ruse Krygovoto",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе Пазара ул. Люляк №11",
+                        "fullAddressEn": " Ruse Pazara ul. Lyulyak №11",
+                        "quarter": "Пазара",
+                        "street": "ул. Люляк",
+                        "num": "11",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.875510614151544,
+                            "longitude": 26.016048317871075,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;ЕТ ЙОВКА АНГЕЛОВА\nРаботи от 18.12.2013\nЗаповед №538/17.12.2013; С нова фирма ПАДАЛСКИ 2015 ЕООД от 01.01.2016; С нова фирма Падалски 2018 ЕООД",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 34237,
+                    "code": "7044",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Братоев Динев",
+                    "nameEn": "Ruse Medica",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ж.к. Здравец Изток ул. Рига №11",
+                        "fullAddressEn": " Ruse zh.k. Zdravets Iztok ul. Riga №11",
+                        "quarter": "ж.к. Здравец Изток",
+                        "street": "ул. Рига",
+                        "num": "11",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.84994970841344,
+                            "longitude": 25.993473877315523,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "Заповед 108/01.03.2018г., прехвърлен на Вяра 17 ЕООД на 12.03.2018г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7044",
+                    "hubName": "Русе Братоев Динев",
+                    "hubNameEn": "Ruse Medica",
+                    "isDrive": false
+                },
+                {
+                    "id": 34374,
+                    "code": "7046",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе България 123",
+                    "nameEn": "Ruse Bulgaria 123",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе бул. България №123",
+                        "fullAddressEn": " Ruse bul. Bylgariya №123",
+                        "quarter": null,
+                        "street": "бул. България",
+                        "num": "123",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.85956597603926,
+                            "longitude": 26.013652885913885,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798477200000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7046",
+                    "hubName": "Русе България 123",
+                    "hubNameEn": "Ruse Bulgaria 123",
+                    "isDrive": false
+                },
+                {
+                    "id": 34230,
+                    "code": "7042",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе ваз 1",
+                    "nameEn": "Ruse Druzhba",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе кв. Дружба бул. Васил Левски №4 до Волов",
+                        "fullAddressEn": " Ruse kv. Drujba bul. Vasil Levski №4",
+                        "quarter": "кв. Дружба",
+                        "street": "бул. Васил Левски",
+                        "num": "4",
+                        "other": "до Волов",
+                        "location": {
+                            "latitude": 43.8306797989125,
+                            "longitude": 25.970689388885486,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "Прехвърля се управлението от Еконт към ТП „Логит” ООД. от 19.02.2018",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7042",
+                    "hubName": "Русе ваз 1",
+                    "hubNameEn": "Ruse Druzhba",
+                    "isDrive": false
+                },
+                {
+                    "id": 555,
+                    "code": "7019",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Възраждане",
+                    "nameEn": "Ruse Vazrajdane",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе кв. Възраждане ул. Плиска №52",
+                        "fullAddressEn": " Ruse kv. Vazrajdane ul test №52",
+                        "quarter": "кв. Възраждане",
+                        "street": "ул. Плиска",
+                        "num": "52",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.85601561831908,
+                            "longitude": 25.969284017860446,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;ПУМА 10 ЕООД\nРаботи от 24.02.2011 г.\nЗаповед № 65/ 23.02.2011 г.\nПреминава към нов ТП БогданБ ЕООД \nЗаповед №52/05.02.2015 г.\nРаботи от 09.02.2015 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798477200000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 134,
+                    "code": "7006",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Горанов",
+                    "nameEn": "Ruse Borisova",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ж.к. ЦЮР ул. Видин №1",
+                        "fullAddressEn": " Ruse zh.k. CUR ul. Vidin №1",
+                        "quarter": "ж.к. ЦЮР",
+                        "street": "ул. Видин",
+                        "num": "1",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.84271794047722,
+                            "longitude": 25.953568422615035,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;ЕТ ЙОВКА АНГЕЛОВА 11.02.2008-01.11.2011; ЕТ НИКОЛАЙ ПАДАЛСКИ  01.11.2011; С нова фирма ПАДАЛСКИ 2015 ЕООД от 01.01.2016; С нова фирма Падалски 2018 ЕООД\n",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798480800000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 34676,
+                    "code": "7047",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Дружба",
+                    "nameEn": "Ruse Slavyanska",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ж.к. Здравец Изток бул. Тутракан №48",
+                        "fullAddressEn": " Ruse zh.k. Zdravets Iztok Tutrakan Blvd. №48",
+                        "quarter": "ж.к. Здравец Изток",
+                        "street": "бул. Тутракан",
+                        "num": "48",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.84656478579191,
+                            "longitude": 25.94878516071321,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798477200000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 34229,
+                    "code": "7041",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Западна зона",
+                    "nameEn": "Ruse Zapadna zona",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе бул. Христо Ботев №74",
+                        "fullAddressEn": " Ruse bul. Hristo Botev №74",
+                        "quarter": null,
+                        "street": "бул. Христо Ботев",
+                        "num": "74",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.82206375297654,
+                            "longitude": 25.928855827407816,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "Хвала ООД - поема управлението на офиса от 05.02.2018 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7041",
+                    "hubName": "Русе Западна зона",
+                    "hubNameEn": "Ruse Zapadna zona",
+                    "isDrive": false
+                },
+                {
+                    "id": 637,
+                    "code": "7005",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Локомотив",
+                    "nameEn": "Ruse Lokomotiv",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе Локомотив ул. Плиска №91",
+                        "fullAddressEn": " Ruse Lokomotiv ul test №91",
+                        "quarter": "Локомотив",
+                        "street": "ул. Плиска",
+                        "num": "91",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.86069905762074,
+                            "longitude": 25.977376988487222,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;ВИКТОРИ РУСЕ ООД\nРаботи от 12.03.2012г.\nЗаповед 91 / 09.03.2012 г.\nОт 01.09.2018г. Сириус НН 77",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 54,
+                    "code": "7000",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе НЛЦ Населено място",
+                    "nameEn": "Ruse NLC Naseleno myasto",
+                    "phones": [
+                        "[redacted]",
+                        "[redacted]",
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ж.к. Здравец Изток бул. Тутракан №48",
+                        "fullAddressEn": " Ruse zh.k. Zdravets Iztok Tutrakan Blvd. №48",
+                        "quarter": "ж.к. Здравец Изток",
+                        "street": "бул. Тутракан",
+                        "num": "48",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.873987,
+                            "longitude": 26.010088,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "[email]",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798439400000,
+                    "normalBusinessHoursTo": 1798495140000,
+                    "halfDayBusinessHoursFrom": 1798430400000,
+                    "halfDayBusinessHoursTo": 1798462800000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 814,
+                    "code": "7023",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Родина",
+                    "nameEn": "Ruse Rodina",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе жк. Чародейка Г-север асдасд",
+                        "fullAddressEn": " Ruse zk. Charoeika G-sever",
+                        "quarter": "жк. Чародейка Г-север",
+                        "street": null,
+                        "num": "",
+                        "other": "асдасд",
+                        "location": {
+                            "latitude": 43.84511613110139,
+                            "longitude": 25.973075364418037,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;БОГДАНБ ЕООД\nРаботи от 28.03.2014 г.\nЗаповед № 144 / 27.03.2014 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798477200000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7000",
+                    "hubName": "Русе НЛЦ Населено място",
+                    "hubNameEn": "Ruse NLC Naseleno myasto",
+                    "isDrive": false
+                },
+                {
+                    "id": 863,
+                    "code": "7026",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Солун",
+                    "nameEn": "Ruse Solun",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ул. Солун №48",
+                        "fullAddressEn": " Ruse ul. Solun №48",
+                        "quarter": null,
+                        "street": "ул. Солун",
+                        "num": "48",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.84933,
+                            "longitude": 25.96694,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;МДС ТРАНС ЕООД\nРаботи от 18.08.2014 г.\nЗаповед № 371 / 15.08.2014 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7026",
+                    "hubName": "Русе Солун",
+                    "hubNameEn": "Ruse Solun",
+                    "isDrive": false
+                },
+                {
+                    "id": 34228,
+                    "code": "7039",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Търговска Чипровци",
+                    "nameEn": "Ruse Targovska",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ж.к. Здравец Изток ул. Акад. Михаил Арнаудов №2",
+                        "fullAddressEn": " Ruse zh.k. Zdravets Iztok ul. Akad. Mihail Arnaudov №2",
+                        "quarter": "ж.к. Здравец Изток",
+                        "street": "ул. Акад. Михаил Арнаудов",
+                        "num": "2",
+                        "other": "",
+                        "location": {
+                            "latitude": 43.85550623826297,
+                            "longitude": 25.98471259622579,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП ТИЙМ ЕКСПРЕС ООД поема управлението от 01.02.2018 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7039",
+                    "hubName": "Русе Търговска Чипровци",
+                    "hubNameEn": "Ruse Targovska",
+                    "isDrive": false
+                },
+                {
+                    "id": 593,
+                    "code": "7020",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Халите",
+                    "nameEn": "Ruse Halite",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе Централна зона блок.1",
+                        "fullAddressEn": " Ruse Tsentralna zona блок.1",
+                        "quarter": "Централна зона",
+                        "street": null,
+                        "num": "",
+                        "other": "бл. 1",
+                        "location": {
+                            "latitude": 43.85224905774168,
+                            "longitude": 25.95582812126156,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;ЕТ ЙОВКА АНГЕЛОВА Работи от 15.08.2011, Заповед 223/12.08.2008; С нова фирма ПАДАЛСКИ 2015 ЕООД от 01.01.2016; С нова фирма Падалски 2018 ЕООД от 01.07.2018",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7020",
+                    "hubName": "Русе Халите",
+                    "hubNameEn": "Ruse Halite",
+                    "isDrive": false
+                },
+                {
+                    "id": 962,
+                    "code": "7028",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Хан Крум",
+                    "nameEn": "Ruse Han Krum",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе ж.к. Здравец Изток бул. Тутракан №47 тест",
+                        "fullAddressEn": " Ruse zh.k. Zdravets Iztok Tutrakan Blvd. №47",
+                        "quarter": "ж.к. Здравец Изток",
+                        "street": "бул. Тутракан",
+                        "num": "47",
+                        "other": "тест",
+                        "location": {
+                            "latitude": 43.846677096838974,
+                            "longitude": 25.955715541000384,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;Вяра 17 ЕООД\nРаботи от 01.12.2014 г.\nЗаповед № 608 / 25.11.2014 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798476600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo",
+                        "pallet"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "70001",
+                    "hubName": "Русе НЛЦ",
+                    "hubNameEn": "Ruse NLC",
+                    "isDrive": false
+                },
+                {
+                    "id": 34231,
+                    "code": "7043",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Русе Чародейка Г-юг",
+                    "nameEn": "Ruse Charodeika",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 35,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "7000",
+                            "name": "Русе",
+                            "nameEn": "Ruse",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Русе жк. Чародейка Г-юг блок.213 .",
+                        "fullAddressEn": " Ruse zk. Charodeika G-ug блок.213",
+                        "quarter": "жк. Чародейка Г-юг",
+                        "street": null,
+                        "num": "",
+                        "other": "бл. 213 .",
+                        "location": {
+                            "latitude": 43.832577205708745,
+                            "longitude": 25.976869999999963,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "Прехвърля се управлението от Еконт към ТП „Логит” ООД. от 19.02.2018",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "7043",
+                    "hubName": "Русе Чародейка Г-юг",
+                    "hubNameEn": "Ruse Charodeika",
+                    "isDrive": false
+                },
+                {
+                    "id": 623,
+                    "code": "8804",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Сливен Дружба",
+                    "nameEn": "Sliven Druzhba",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 39,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "8800",
+                            "name": "Сливен",
+                            "nameEn": "Sliven",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Сливен кв. Дружба ул. Стефан Стамболов №4 обект 8",
+                        "fullAddressEn": " Sliven kv. Druzhba ul. Stephan Stambolov №4",
+                        "quarter": "кв. Дружба",
+                        "street": "ул. Стефан Стамболов",
+                        "num": "4",
+                        "other": "обект 8",
+                        "location": {
+                            "latitude": 42.67409371151145,
+                            "longitude": 26.345061525697464,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;ДАНИ СН ЕООД\nРаботи от 09.01.2012 г. \nЗаповед 7 / 06.01.2012 г.\nПреминава към нов партньор със заповед № 112 / 20.03.2015 г.\nБРТД АД; Работи от 01.04.2015 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "8800",
+                    "hubName": "Сливен Светлина",
+                    "hubNameEn": "Sliven Svetlina",
+                    "isDrive": false
+                },
+                {
+                    "id": 589,
+                    "code": "1055",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "София Дружба 1",
+                    "nameEn": "Sofia Drujba 1",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 41,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "1000",
+                            "name": "София",
+                            "nameEn": "Sofia",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " София жк Дружба-1 блок.108 .",
+                        "fullAddressEn": " Sofia zhk Druzhba-1 блок.108",
+                        "quarter": "жк Дружба-1",
+                        "street": null,
+                        "num": "",
+                        "other": "бл. 108 .",
+                        "location": {
+                            "latitude": 42.6679356907463,
+                            "longitude": 23.391979625778163,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "СИРИУС НН 77 ООД Преподписан от 01.05.2013; Работи от 13.09.2012; прекратен СИРИУС НП ЕООД Работи от 15.08 (Зап.223/12.08)",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "1100",
+                    "hubName": "София НЛЦ Искър",
+                    "hubNameEn": "Sofia NLC Iskar",
+                    "isDrive": false
+                },
+                {
+                    "id": 979,
+                    "code": "1116",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "София Дружба Илия Бешков",
+                    "nameEn": "Sofia Drujba Iliya Beshkov",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 41,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "1000",
+                            "name": "София",
+                            "nameEn": "Sofia",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " София жк Дружба-2 ул. Илия Бешков №12 до м-н Мания",
+                        "fullAddressEn": " Sofia zhk Druzhba-2 ul. Iliya Beshkov №12",
+                        "quarter": "жк Дружба-2",
+                        "street": "ул. Илия Бешков",
+                        "num": "12",
+                        "other": "до м-н Мания",
+                        "location": {
+                            "latitude": 42.65690774196168,
+                            "longitude": 23.40104072883605,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;ПАХАТА ЕООД\nРаботи от 10.12.2014 г.\nЗаповед № 646 / 05.12.2014 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798479000000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "1100",
+                    "hubName": "София НЛЦ Искър",
+                    "hubNameEn": "Sofia NLC Iskar",
+                    "isDrive": false
+                },
+                {
+                    "id": 1027,
+                    "code": "1125",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "София Цариградски комплекс",
+                    "nameEn": "Sofia Carigradski kompleks",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 41,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "1000",
+                            "name": "София",
+                            "nameEn": "Sofia",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " София жк Дружба-2 блок.284 до вход Ж",
+                        "fullAddressEn": " Sofia zhk Druzhba-2 блок.284",
+                        "quarter": "жк Дружба-2",
+                        "street": null,
+                        "num": "",
+                        "other": "бл. 284 до вход Ж",
+                        "location": {
+                            "latitude": 42.6474797512589,
+                            "longitude": 23.40240832710265,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;Стефи Експрес ЕООД\nРаботи от 23.02.2015 г.\nЗаповед № 71 /18.02.2015 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "1100",
+                    "hubName": "София НЛЦ Искър",
+                    "hubNameEn": "Sofia NLC Iskar",
+                    "isDrive": false
+                },
+                {
+                    "id": 775,
+                    "code": "6305",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Хасково Kняз Борис",
+                    "nameEn": "Haskovo Knyaz Boris",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 45,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "6300",
+                            "name": "Хасково",
+                            "nameEn": "Haskovo",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Хасково Дружба 1 ул. Княз Борис I №3",
+                        "fullAddressEn": " Haskovo Druzhba 1 ul. Knyaz Boris I №3",
+                        "quarter": "Дружба 1",
+                        "street": "ул. Княз Борис I",
+                        "num": "3",
+                        "other": "",
+                        "location": {
+                            "latitude": 41.938687385760666,
+                            "longitude": 25.55429682209013,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "ТП;Анджелина 08 ЕООД\nРаботи от 11.11.2013 г.\nЗаповед № 487/07.11.2013 г.",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798439400000,
+                    "normalBusinessHoursTo": 1798475400000,
+                    "halfDayBusinessHoursFrom": 1798439400000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "6300",
+                    "hubName": "Хасково НЛЦ",
+                    "hubNameEn": "Haskovo NLC",
+                    "isDrive": false
+                },
+                {
+                    "id": 34793,
+                    "code": "8615",
+                    "isMPS": false,
+                    "isAPS": false,
+                    "name": "Ямбол Трите вятъра",
+                    "nameEn": "Yambol Trite vyatara",
+                    "phones": [
+                        "[redacted]"
+                    ],
+                    "emails": [
+                        "[redacted]"
+                    ],
+                    "address": {
+                        "id": null,
+                        "city": {
+                            "id": 48,
+                            "country": {
+                                "id": 1033,
+                                "code2": "BG",
+                                "code3": "BGR",
+                                "name": "България",
+                                "nameEn": "Bulgaria",
+                                "isEU": true
+                            },
+                            "postCode": "8600",
+                            "name": "Ямбол",
+                            "nameEn": "Yambol",
+                            "regionName": null,
+                            "regionNameEn": null,
+                            "phoneCode": null,
+                            "location": null,
+                            "expressCityDeliveries": null,
+                            "monday": null,
+                            "tuesday": null,
+                            "wednesday": null,
+                            "thursday": null,
+                            "friday": null,
+                            "saturday": null,
+                            "sunday": null,
+                            "serviceDays": null,
+                            "zoneId": null,
+                            "zoneName": null,
+                            "zoneNameEn": null,
+                            "servingOffices": []
+                        },
+                        "fullAddress": " Ямбол ул. Дружба №1",
+                        "fullAddressEn": " Yambol ul. Druzhba №1",
+                        "quarter": null,
+                        "street": "ул. Дружба",
+                        "num": "1",
+                        "other": "",
+                        "location": {
+                            "latitude": 42.48217296385268,
+                            "longitude": 26.49947416931151,
+                            "confidence": 3
+                        },
+                        "zip": null,
+                        "hezid": null
+                    },
+                    "info": "",
+                    "currency": "EUR",
+                    "language": null,
+                    "normalBusinessHoursFrom": 1798441200000,
+                    "normalBusinessHoursTo": 1798473600000,
+                    "halfDayBusinessHoursFrom": 1798441200000,
+                    "halfDayBusinessHoursTo": 1798455600000,
+                    "shipmentTypes": [
+                        "post",
+                        "courier",
+                        "cargo"
+                    ],
+                    "partnerCode": "",
+                    "hubCode": "8615",
+                    "hubName": "Ямбол Трите вятъра",
+                    "hubNameEn": "Yambol Trite vyatara",
+                    "isDrive": false
+                }
+            ]
+        }
+    },
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Nomenclatures/NomenclaturesService.getStreets.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "streets": [
+                {
+                    "id": 9798,
+                    "cityID": 35,
+                    "name": "ул. Борисова",
+                    "nameEn": "ul. Borisova"
+                }
+            ]
+        }
+    },
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Nomenclatures/NomenclaturesService.getQuarters.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "quarters": [
+                {
+                    "id": 2897,
+                    "cityID": 35,
+                    "name": "кв. Дружба",
+                    "nameEn": "kv. Drujba"
+                },
+                {
+                    "id": 2898,
+                    "cityID": 35,
+                    "name": "кв. Дружбаа",
+                    "nameEn": "kv. Drujba 3"
+                },
+                {
+                    "id": 25361,
+                    "cityID": 35,
+                    "name": "кв. Дружба 2",
+                    "nameEn": "kv. Drujba 2"
+                }
+            ]
+        }
+    }
+]

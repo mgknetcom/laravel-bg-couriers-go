@@ -1,0 +1,39 @@
+{
+  "status": 0,
+  "message": "",
+  "data": [
+    {
+      "ID": "68134",
+      "NAME": "СОФИЯ",
+      "COUNTRY_ID": "100",
+      "DISTRICT": "СОФИЯ-ГРАД",
+      "MUNICIPALITY": "СТОЛИЧНА",
+      "CITY_TYPE": "гр.",
+      "POSTCODE": "1000",
+      "EKNM": "68134",
+      "DELIVERY_WEEK_DAYS": "1111100"
+    },
+    {
+      "ID": "63427",
+      "NAME": "РУСЕ",
+      "COUNTRY_ID": "100",
+      "DISTRICT": "РУСЕ",
+      "MUNICIPALITY": "РУСЕ",
+      "CITY_TYPE": "гр.",
+      "POSTCODE": "7000",
+      "EKNM": "63427",
+      "DELIVERY_WEEK_DAYS": "1111100"
+    },
+    {
+      "ID": "68850",
+      "NAME": "СОФИЯНЦИ",
+      "COUNTRY_ID": "100",
+      "DISTRICT": "СЛИВЕН",
+      "MUNICIPALITY": "СЛИВЕН",
+      "CITY_TYPE": "с.",
+      "POSTCODE": "8888",
+      "EKNM": "68850",
+      "DELIVERY_WEEK_DAYS": "0100100"
+    }
+  ]
+}

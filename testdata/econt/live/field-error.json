@@ -1,0 +1,36 @@
+[
+    {
+        "method": "POST",
+        "url": "https://demo.econt.com/ee/services/Shipments/LabelService.createLabel.json",
+        "status": 517,
+        "contentType": "application/json; charset=utf-8;",
+        "type": "json",
+        "body": {
+            "type": "ExInvalidParam",
+            "message": " ",
+            "fields": [],
+            "innerErrors": [
+                {
+                    "type": "ExInvalidParam",
+                    "message": "получател: ",
+                    "fields": [],
+                    "innerErrors": [
+                        {
+                            "type": "ExInvalidParam",
+                            "message": " ",
+                            "fields": [],
+                            "innerErrors": [
+                                {
+                                    "type": "ExInvalidCity",
+                                    "message": "Невалиднo населено място.",
+                                    "fields": [],
+                                    "innerErrors": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

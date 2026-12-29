@@ -1,0 +1,32 @@
+{
+  "data": [
+    {
+      "id": "4021",
+      "type": "apm",
+      "image": "https://example.test/apm.jpg",
+      "lat": "42.6977",
+      "lng": "23.3219",
+      "title": "BOX NOW Витоша",
+      "name": "Витоша 1",
+      "addressLine1": "бул. Витоша 1",
+      "addressLine2": "София",
+      "postalCode": "1000",
+      "country": "BG",
+      "note": "До входа на магазина",
+      "expectedDeliveryTime": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "id": "5133",
+      "type": "apm",
+      "lat": "43.8486",
+      "lng": "25.9708",
+      "title": "BOX NOW Русе Център",
+      "name": "Русе Център",
+      "addressLine1": "ул. Александровска 1",
+      "addressLine2": "Русе",
+      "postalCode": "7000",
+      "country": "BG",
+      "note": null
+    }
+  ]
+}

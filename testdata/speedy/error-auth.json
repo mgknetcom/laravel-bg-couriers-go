@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "Invalid username or password",
+    "id": "EE-0003",
+    "code": 1
+  }
+}

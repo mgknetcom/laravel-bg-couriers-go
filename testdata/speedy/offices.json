@@ -1,0 +1,67 @@
+{
+  "offices": [
+    {
+      "id": 700,
+      "name": "РУСЕ - ЦЕНТЪР",
+      "nameEn": "RUSE - CENTER",
+      "siteId": 63427,
+      "address": {
+        "countryId": 100,
+        "siteId": 63427,
+        "siteType": "гр.",
+        "siteName": "РУСЕ",
+        "postCode": "7000",
+        "streetId": 1,
+        "streetType": "ул.",
+        "streetName": "ПРИМЕРНА",
+        "streetNo": "1",
+        "x": 25.9708,
+        "y": 43.8486,
+        "fullAddressString": "гр. РУСЕ, ул. ПРИМЕРНА No 1",
+        "siteAddressString": "гр. РУСЕ",
+        "localAddressString": "ул. ПРИМЕРНА No 1"
+      },
+      "workingTimeFrom": "09:00",
+      "workingTimeTo": "18:00",
+      "workingTimeHalfFrom": "09:00",
+      "workingTimeHalfTo": "13:00",
+      "workingTimeDayOffFrom": null,
+      "workingTimeDayOffTo": null,
+      "maxParcelWeight": 50.0,
+      "type": "OFFICE",
+      "palletOffice": false,
+      "cardPaymentAllowed": true,
+      "cashPaymentAllowed": true,
+      "pickUpAllowed": true,
+      "dropOffAllowed": true
+    },
+    {
+      "id": 7015,
+      "name": "РУСЕ - АВТОМАТ МОЛ",
+      "nameEn": "RUSE - APT MALL",
+      "siteId": 63427,
+      "address": {
+        "countryId": 100,
+        "siteId": 63427,
+        "siteName": "РУСЕ",
+        "postCode": "7000",
+        "x": 25.9551,
+        "y": 43.8402,
+        "fullAddressString": "гр. РУСЕ, бул. ПРИМЕРЕН No 2",
+        "localAddressString": "бул. ПРИМЕРЕН No 2"
+      },
+      "workingTimeFrom": "00:00",
+      "workingTimeTo": "23:59",
+      "workingTimeHalfFrom": "00:00",
+      "workingTimeHalfTo": "23:59",
+      "workingTimeDayOffFrom": "00:00",
+      "workingTimeDayOffTo": "23:59",
+      "maxParcelWeight": 20.0,
+      "type": "APT",
+      "cardPaymentAllowed": true,
+      "cashPaymentAllowed": false,
+      "pickUpAllowed": true,
+      "dropOffAllowed": true
+    }
+  ]
+}

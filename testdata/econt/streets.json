@@ -1,0 +1,46 @@
+{
+  "streets": [
+    {
+      "id": 9798,
+      "cityID": 35,
+      "name": "ул. Борисова",
+      "nameEn": "ul. Borisova"
+    },
+    {
+      "id": 138556,
+      "cityID": 35,
+      "name": "ул. Александровска",
+      "nameEn": "ul. Aleksandrovska"
+    },
+    {
+      "id": 376,
+      "cityID": 35,
+      "name": "ул. архитект иванов",
+      "nameEn": "ul. arhitekt ivanov"
+    },
+    {
+      "id": 378,
+      "cityID": 35,
+      "name": "ул. цар планина",
+      "nameEn": "ul. arhitekt planina"
+    },
+    {
+      "id": 386,
+      "cityID": 35,
+      "name": "ул. слатин",
+      "nameEn": "ul. Trakiya"
+    },
+    {
+      "id": 387,
+      "cityID": 35,
+      "name": "ул. Васил",
+      "nameEn": "ul. Silistra"
+    },
+    {
+      "id": 394,
+      "cityID": 35,
+      "name": "ул. Васил Априлов",
+      "nameEn": "ul. Vasil Aprilov"
+    }
+  ]
+}

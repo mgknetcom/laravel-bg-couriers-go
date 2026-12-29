@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "errorMessage": null,
+  "response": [
+    {
+      "destinationID": "3792",
+      "destinationName": "Пловдив",
+      "destinationNameInEnglish": "Plovdiv",
+      "destinationZone": "1",
+      "destinationPostCode": "4000",
+      "destinationProvince": "Пловдив",
+      "destinationServicingDays": "1111110",
+      "destinationCanSendPallets": "1",
+      "destinationServicingOfficeID": "107"
+    }
+  ]
+}

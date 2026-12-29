@@ -1,0 +1,23 @@
+{
+  "error": null,
+  "errorMessage": null,
+  "response": {
+    "totalCourierServicesPrice": "9.20000",
+    "mainServicePrice": "9.20000",
+    "additionalServicesPrice": "0.00000",
+    "cashOnDeliveryPrice": "0.00000",
+    "insurancePrice": "0.00000",
+    "fuelTaxValue": "29.50000",
+    "fuelTaxPrice": "2.71400",
+    "priceListToBeUsed": "MAIN",
+    "price": "11.9140",
+    "priceStandard": null,
+    "mainCurrency": "BGN",
+    "secondCurrency": "EURO",
+    "priceSecondCurrency": "6.09153",
+    "priceStandardSecondCurrency": "0.00000",
+    "exchangeRate": 1.95583,
+    "exchangeRateBase": "EURO",
+    "exchangeRateTarget": "BGN"
+  }
+}

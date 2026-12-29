@@ -1,0 +1,36 @@
+{
+  "status": 0,
+  "message": "",
+  "data": [
+    {
+      "DATE": "2027-01-06 10:15:00",
+      "STATUS_ID": "7",
+      "STATUS_NAME": "Доставена",
+      "SUBSTATUS_ID": null,
+      "SUBSTATUS_NAME": null,
+      "LOCATION": "СОФИЯ",
+      "OFFICE": "СОФИЯ ЦЕНТЪР",
+      "CONSIGNEE": "[redacted]"
+    },
+    {
+      "DATE": "2027-01-05 09:00:00",
+      "STATUS_ID": "1",
+      "STATUS_NAME": "Създадена",
+      "SUBSTATUS_ID": null,
+      "SUBSTATUS_NAME": null,
+      "LOCATION": "РУСЕ",
+      "OFFICE": "РУСЕ",
+      "CONSIGNEE": null
+    },
+    {
+      "DATE": "2027-01-06 08:30:00",
+      "STATUS_ID": "5",
+      "STATUS_NAME": "В доставка",
+      "SUBSTATUS_ID": null,
+      "SUBSTATUS_NAME": null,
+      "LOCATION": "СОФИЯ",
+      "OFFICE": "СОФИЯ ЦЕНТЪР",
+      "CONSIGNEE": null
+    }
+  ]
+}

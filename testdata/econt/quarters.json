@@ -1,0 +1,34 @@
+{
+  "quarters": [
+    {
+      "id": 1548,
+      "cityID": 35,
+      "name": "ж.к. Здравец Изток",
+      "nameEn": "zh.k. Zdravets Iztok"
+    },
+    {
+      "id": 2225,
+      "cityID": 35,
+      "name": "кв. Образцов Чифлик",
+      "nameEn": "kv. Obraztsov Chiflik"
+    },
+    {
+      "id": 2226,
+      "cityID": 35,
+      "name": "кв. Трите Гълъба",
+      "nameEn": "kv. Trite Gylyba"
+    },
+    {
+      "id": 2896,
+      "cityID": 35,
+      "name": "жк. Чародейка Г-юг",
+      "nameEn": "zk. Charodeika G-ug"
+    },
+    {
+      "id": 2897,
+      "cityID": 35,
+      "name": "кв. Дружба",
+      "nameEn": "kv. Drujba"
+    }
+  ]
+}

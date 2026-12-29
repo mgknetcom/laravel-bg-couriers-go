@@ -1,0 +1,29 @@
+{
+  "error": null,
+  "errorMessage": null,
+  "response": {
+    "barcode": "9100000000",
+    "createdDate": "2027-01-05 10:00:00",
+    "fromDestination": "ПЛОВДИВ",
+    "toDestination": "СОФИЯ",
+    "senderFirm": "[redacted]",
+    "senderName": "[redacted]",
+    "senderAddress": "[redacted]",
+    "senderAddressNumber": null,
+    "senderPhone": "+359880000001",
+    "recipientFirm": null,
+    "recipientName": "[redacted]",
+    "recipientPhone": "+359880000002",
+    "recipientAddress": "[redacted]",
+    "recipientAddressNumber": "1",
+    "description": "КНИГИ",
+    "otherConditions": null,
+    "parcelCount": "2",
+    "weight": "3.000",
+    "firstPossibleDeliveryDate": "2027-01-06",
+    "cashOnDelivery": "25.50",
+    "postalMoneyOrder": null,
+    "declaredValue": "20.00",
+    "priceTotal": "6.09"
+  }
+}

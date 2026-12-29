@@ -1,0 +1,15 @@
+{
+  "code": 400,
+  "message": "Validation Failed",
+  "errors": {
+    "children": {
+      "awbRecipient": {
+        "children": {
+          "phoneNumber": {"errors": ["Невалиден телефонен номер 0880000002."]},
+          "name": {}
+        }
+      },
+      "service": {"errors": ["Услугата не е налична."]}
+    }
+  }
+}

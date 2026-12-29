@@ -1,0 +1,15 @@
+{
+  "data": [
+    {
+      "oohId": 1001, "name": "easybox Мол Русе", "county": "Русе", "country": "Bulgaria", "city": "Русе",
+      "address": "бул. Липник 129", "postalCode": "7005", "lat": "43.8426", "lng": "25.9763",
+      "phone": null, "email": null,
+      "schedule": [
+        {"day": 1, "openingHour": "00:00", "closingHour": "23:59"},
+        {"day": 7, "openingHour": "00:00", "closingHour": "23:59"}
+      ],
+      "oohType": 0
+    }
+  ],
+  "total": 2, "currentPage": 1, "pages": 2, "perPage": 1
+}

@@ -1,0 +1,27 @@
+{
+  "status": 0,
+  "message": "",
+  "data": [
+    {
+      "ID": "3268",
+      "NAME": "ЧЕРКОВНА",
+      "CITY_ID": "68134",
+      "TYPE_NAME": "ул.",
+      "STREET_TYPE_ID": "1"
+    },
+    {
+      "ID": "3270",
+      "NAME": "ВИТОША",
+      "CITY_ID": "68134",
+      "TYPE_NAME": "бул.",
+      "STREET_TYPE_ID": "1"
+    },
+    {
+      "ID": "9101",
+      "NAME": "МЛАДОСТ 1",
+      "CITY_ID": "68134",
+      "TYPE_NAME": "ж.к.",
+      "STREET_TYPE_ID": "2"
+    }
+  ]
+}

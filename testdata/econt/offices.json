@@ -1,0 +1,398 @@
+{
+  "offices": [
+    {
+      "id": 1029,
+      "code": "1127",
+      "isMPS": false,
+      "isAPS": false,
+      "name": "София",
+      "nameEn": "Sofia",
+      "phones": [
+        "+359 00 000 00 00"
+      ],
+      "emails": [
+        "office@example.test"
+      ],
+      "address": {
+        "id": null,
+        "city": {
+          "id": 41,
+          "country": {
+            "id": 1033,
+            "code2": "BG",
+            "code3": "BGR",
+            "name": "България",
+            "nameEn": "Bulgaria",
+            "isEU": true
+          },
+          "postCode": "1000",
+          "name": "София",
+          "nameEn": "Sofia",
+          "regionName": null,
+          "regionNameEn": null,
+          "phoneCode": null,
+          "location": null,
+          "expressCityDeliveries": null,
+          "monday": null,
+          "tuesday": null,
+          "wednesday": null,
+          "thursday": null,
+          "friday": null,
+          "saturday": null,
+          "sunday": null,
+          "serviceDays": null,
+          "zoneId": null,
+          "zoneName": null,
+          "zoneNameEn": null,
+          "servingOffices": []
+        },
+        "fullAddress": " София ул. Резбарска №11 След магазин Кауфланд до гараж Малашевци",
+        "fullAddressEn": " Sofia ul. Rezbarska №11",
+        "quarter": null,
+        "street": "ул. Резбарска",
+        "num": "11",
+        "other": "След магазин Кауфланд до гараж Малашевци",
+        "location": {
+          "latitude": 42.7155362726146,
+          "longitude": 23.359397797821472,
+          "confidence": 3
+        },
+        "zip": null,
+        "hezid": null
+      },
+      "info": "ТП;Темпо Ком ЕООД\nРаботи от 28.02.2015 г.\nЗаповед № 80 / 24.02.2015 г.",
+      "currency": "EUR",
+      "language": null,
+      "normalBusinessHoursFrom": 1798430400000,
+      "normalBusinessHoursTo": 1798484400000,
+      "halfDayBusinessHoursFrom": 1798441200000,
+      "halfDayBusinessHoursTo": 1798455600000,
+      "shipmentTypes": [
+        "post",
+        "courier",
+        "cargo",
+        "pallet"
+      ],
+      "partnerCode": "",
+      "hubCode": "1000",
+      "hubName": "София НЛЦ Населено място",
+      "hubNameEn": "Sofiya NLC Naseleno miasto",
+      "isDrive": false
+    },
+    {
+      "id": 926,
+      "code": "10068",
+      "isMPS": false,
+      "isAPS": false,
+      "name": "София - Коста Москов",
+      "nameEn": "Sofia - Kosta Moskov",
+      "phones": [
+        "+359 00 000 00 00"
+      ],
+      "emails": [
+        "office@example.test"
+      ],
+      "address": {
+        "id": null,
+        "city": {
+          "id": 41,
+          "country": {
+            "id": 1033,
+            "code2": "BG",
+            "code3": "BGR",
+            "name": "България",
+            "nameEn": "Bulgaria",
+            "isEU": true
+          },
+          "postCode": "1000",
+          "name": "София",
+          "nameEn": "Sofia",
+          "regionName": null,
+          "regionNameEn": null,
+          "phoneCode": null,
+          "location": null,
+          "expressCityDeliveries": null,
+          "monday": null,
+          "tuesday": null,
+          "wednesday": null,
+          "thursday": null,
+          "friday": null,
+          "saturday": null,
+          "sunday": null,
+          "serviceDays": null,
+          "zoneId": null,
+          "zoneName": null,
+          "zoneNameEn": null,
+          "servingOffices": []
+        },
+        "fullAddress": " София кв. Хладилника ул. Филип Кутев №137",
+        "fullAddressEn": " Sofia kv. Hladilnika ul. Filip Kutev №137",
+        "quarter": "кв. Хладилника",
+        "street": "ул. Филип Кутев",
+        "num": "137",
+        "other": "",
+        "location": {
+          "latitude": 42.71619185724871,
+          "longitude": 23.358675445785593,
+          "confidence": 3
+        },
+        "zip": null,
+        "hezid": null
+      },
+      "info": "МФ;ЛОЗЕНЕЦ 18 ЕООД \nРаботи от 01.10.2014 г.\nЗАПОВЕД № 457/29.09.2014 г. \n",
+      "currency": "EUR",
+      "language": null,
+      "normalBusinessHoursFrom": 1798441200000,
+      "normalBusinessHoursTo": 1798484400000,
+      "halfDayBusinessHoursFrom": 1798441200000,
+      "halfDayBusinessHoursTo": 1798455600000,
+      "shipmentTypes": [
+        "post",
+        "courier",
+        "cargo",
+        "pallet"
+      ],
+      "partnerCode": "",
+      "hubCode": "12005",
+      "hubName": "София НЛЦ Орион",
+      "hubNameEn": "Sofia NLC Orion",
+      "isDrive": false
+    },
+    {
+      "id": 914,
+      "code": "9999",
+      "isMPS": false,
+      "isAPS": true,
+      "name": "Еконтомат (fixture)",
+      "nameEn": "Sofia Aksakov",
+      "phones": [
+        "+359 00 000 00 00"
+      ],
+      "emails": [
+        "office@example.test"
+      ],
+      "address": {
+        "id": null,
+        "city": {
+          "id": 41,
+          "country": {
+            "id": 1033,
+            "code2": "BG",
+            "code3": "BGR",
+            "name": "България",
+            "nameEn": "Bulgaria",
+            "isEU": true
+          },
+          "postCode": "1000",
+          "name": "София",
+          "nameEn": "Sofia",
+          "regionName": null,
+          "regionNameEn": null,
+          "phoneCode": null,
+          "location": null,
+          "expressCityDeliveries": null,
+          "monday": null,
+          "tuesday": null,
+          "wednesday": null,
+          "thursday": null,
+          "friday": null,
+          "saturday": null,
+          "sunday": null,
+          "serviceDays": null,
+          "zoneId": null,
+          "zoneName": null,
+          "zoneNameEn": null,
+          "servingOffices": []
+        },
+        "fullAddress": " София ул. Аксаков №15",
+        "fullAddressEn": " Sofia ul. Aksakov №15",
+        "quarter": null,
+        "street": "ул. Аксаков",
+        "num": "15",
+        "other": "",
+        "location": {
+          "latitude": 42.69341,
+          "longitude": 23.33133,
+          "confidence": 3
+        },
+        "zip": null,
+        "hezid": null
+      },
+      "info": "ТП;Интерпартнер ООД\nРаботи от 04.11.2014 г.\nЗаповед № 543 /31.10.2014 г.; ЕМ СИ ЕМ КЪМПАНИ ЕООД от 23.04.2015, Заповед 149/22.04.2015г.",
+      "currency": "EUR",
+      "language": null,
+      "normalBusinessHoursFrom": 1798441200000,
+      "normalBusinessHoursTo": 1798477200000,
+      "halfDayBusinessHoursFrom": 1798441200000,
+      "halfDayBusinessHoursTo": 1798455600000,
+      "shipmentTypes": [
+        "post",
+        "courier",
+        "cargo"
+      ],
+      "partnerCode": "",
+      "hubCode": "12005",
+      "hubName": "София НЛЦ Орион",
+      "hubNameEn": "Sofia NLC Orion",
+      "isDrive": false
+    },
+    {
+      "id": 1108,
+      "code": "9035",
+      "isMPS": false,
+      "isAPS": false,
+      "name": "Варна",
+      "nameEn": "Varna",
+      "phones": [
+        "+359 00 000 00 00"
+      ],
+      "emails": [
+        "office@example.test"
+      ],
+      "address": {
+        "id": null,
+        "city": {
+          "id": 7,
+          "country": {
+            "id": 1033,
+            "code2": "BG",
+            "code3": "BGR",
+            "name": "България",
+            "nameEn": "Bulgaria",
+            "isEU": true
+          },
+          "postCode": "9000",
+          "name": "Варна",
+          "nameEn": "Varna",
+          "regionName": null,
+          "regionNameEn": null,
+          "phoneCode": null,
+          "location": null,
+          "expressCityDeliveries": null,
+          "monday": null,
+          "tuesday": null,
+          "wednesday": null,
+          "thursday": null,
+          "friday": null,
+          "saturday": null,
+          "sunday": null,
+          "serviceDays": null,
+          "zoneId": null,
+          "zoneName": null,
+          "zoneNameEn": null,
+          "servingOffices": []
+        },
+        "fullAddress": " Варна бул. Република №59",
+        "fullAddressEn": " Varna bul. Republika №59",
+        "quarter": null,
+        "street": "бул. Република",
+        "num": "59",
+        "other": "",
+        "location": {
+          "latitude": 43.22461089252822,
+          "longitude": 27.874231180505717,
+          "confidence": 3
+        },
+        "zip": null,
+        "hezid": null
+      },
+      "info": "ТП;Лийн ЕООД\nРаботи от 01.08.2015 г.\nЗаповед № 266/29.07.2015 г.",
+      "currency": "EUR",
+      "language": null,
+      "normalBusinessHoursFrom": 1798439400000,
+      "normalBusinessHoursTo": 1798455900000,
+      "halfDayBusinessHoursFrom": 1798439400000,
+      "halfDayBusinessHoursTo": 1798457400000,
+      "shipmentTypes": [
+        "post",
+        "courier",
+        "cargo",
+        "pallet"
+      ],
+      "partnerCode": "",
+      "hubCode": "9000",
+      "hubName": "Варна НЛЦ",
+      "hubNameEn": "Varna NLC",
+      "isDrive": false
+    },
+    {
+      "id": 34183,
+      "code": "9037",
+      "isMPS": false,
+      "isAPS": false,
+      "name": "Варна - Западна промишлена зона",
+      "nameEn": "Varna - Zapadna promishena zona",
+      "phones": [
+        "+359 00 000 00 00"
+      ],
+      "emails": [
+        "office@example.test"
+      ],
+      "address": {
+        "id": null,
+        "city": {
+          "id": 7,
+          "country": {
+            "id": 1033,
+            "code2": "BG",
+            "code3": "BGR",
+            "name": "България",
+            "nameEn": "Bulgaria",
+            "isEU": true
+          },
+          "postCode": "9000",
+          "name": "Варна",
+          "nameEn": "Varna",
+          "regionName": null,
+          "regionNameEn": null,
+          "phoneCode": null,
+          "location": null,
+          "expressCityDeliveries": null,
+          "monday": null,
+          "tuesday": null,
+          "wednesday": null,
+          "thursday": null,
+          "friday": null,
+          "saturday": null,
+          "sunday": null,
+          "serviceDays": null,
+          "zoneId": null,
+          "zoneName": null,
+          "zoneNameEn": null,
+          "servingOffices": []
+        },
+        "fullAddress": " Варна кв. Западна Промишлена Зона ул. Перла №20 блок.21",
+        "fullAddressEn": " Varna kv. Zapadna Promishlena Zona ul. Perla №20 блок.21",
+        "quarter": "кв. Западна Промишлена Зона",
+        "street": "ул. Перла",
+        "num": "20",
+        "other": "бл. 21",
+        "location": {
+          "latitude": 43.219281025374684,
+          "longitude": 27.863857389345164,
+          "confidence": 3
+        },
+        "zip": null,
+        "hezid": null
+      },
+      "info": "Откриване на рецепция на “ЛИЙН” ЕООД от 23.10.2017",
+      "currency": "EUR",
+      "language": null,
+      "normalBusinessHoursFrom": 1798441200000,
+      "normalBusinessHoursTo": 1798473600000,
+      "halfDayBusinessHoursFrom": 1798441200000,
+      "halfDayBusinessHoursTo": 1798455600000,
+      "shipmentTypes": [
+        "post",
+        "courier",
+        "cargo",
+        "pallet"
+      ],
+      "partnerCode": "",
+      "hubCode": "9037",
+      "hubName": "Варна - Западна промишлена зона",
+      "hubNameEn": "Varna - Zapadna promishena zona",
+      "isDrive": false
+    }
+  ]
+}

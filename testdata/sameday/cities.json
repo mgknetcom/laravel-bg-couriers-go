@@ -1,0 +1,6 @@
+{
+  "data": [
+    {"id": 2231, "name": "Русе", "county": {"id": 18, "name": "Русе", "code": "RS"}, "postalCode": "7000", "extraKM": 0, "village": ""}
+  ],
+  "total": 1, "currentPage": 1, "pages": 1, "perPage": 20
+}

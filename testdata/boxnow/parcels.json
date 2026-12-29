@@ -1,0 +1,20 @@
+{
+  "pagination": {"first": null, "last": null, "next": null, "prev": null},
+  "count": 1,
+  "data": [
+    {
+      "id": "1234567890",
+      "state": "delivered",
+      "parcelLabelUrl": "https://example.test/label.pdf",
+      "cancelationRequested": false,
+      "events": [
+        {"type": "delivered", "locationDisplayName": "BOX NOW Витоша", "locationId": "4021", "postalCode": "1000", "createTime": "2026-12-31T09:12:00.000Z"},
+        {"type": "new", "locationDisplayName": "Склад", "locationId": "2", "postalCode": "7000", "createTime": "2026-12-29T08:00:00.000Z"},
+        {"type": "in-depot", "locationDisplayName": "Депо София", "locationId": "1", "postalCode": "1000", "createTime": "2026-12-30T06:30:00.000Z"},
+        {"type": "final-destination", "locationDisplayName": "BOX NOW Витоша", "locationId": "4021", "postalCode": "1000", "createTime": "2026-12-30T14:45:00.000Z"}
+      ],
+      "createTime": "2026-12-29T08:00:00.000Z",
+      "updateTime": "2026-12-31T09:12:00.000Z"
+    }
+  ]
+}

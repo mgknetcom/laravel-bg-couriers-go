@@ -1,0 +1,11 @@
+{
+  "expeditionSummary": {"delivered": true, "canceled": false, "deliveryAttempts": 1, "awbNumber": "4EMGBG1234567", "awbWeight": 1.5, "servicePayment": 4.9, "cashOnDelivery": 25.5, "redirectionsAttempts": 0, "deliveredAt": "2026-12-30T14:00:00+02:00", "lastDeliveryAttempt": "2026-12-30T14:00:00+02:00"},
+  "expeditionHistory": [
+    {"statusId": 9, "status": "Delivered", "statusLabel": "Пратката е доставена", "statusState": "Delivered", "statusDate": "2026-12-30T14:00:00+02:00", "county": "Русе", "reason": "", "transitLocation": "Русе"},
+    {"statusId": 1, "status": "AWB created", "statusLabel": "Създадена товарителница", "statusState": "Created", "statusDate": "2026-12-29T09:00:00+02:00", "county": "София", "reason": "", "transitLocation": ""},
+    {"statusId": 4, "status": "In transit", "statusLabel": "В транзит", "statusState": "In transit", "statusDate": "2026-12-29T20:00:00+02:00", "county": "София", "reason": "", "transitLocation": "София хъб"},
+    {"statusId": 33, "status": "Out for delivery", "statusLabel": "В доставка", "statusState": "Out for delivery", "statusDate": "2026-12-30T08:00:00+02:00", "county": "Русе", "reason": "", "transitLocation": "Русе"}
+  ],
+  "parcelsStatus": [],
+  "expeditionStatus": {"statusId": 9, "status": "Delivered", "statusLabel": "Пратката е доставена", "statusState": "Delivered", "statusDate": "2026-12-30T14:00:00+02:00", "county": "Русе", "reason": "", "transitLocation": "Русе"}
+}
